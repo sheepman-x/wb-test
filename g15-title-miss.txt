@@ -1,0 +1,3 @@
+# 普通标题对照
+
+G-15 title-miss PR: label bug but no 登录 in title.
