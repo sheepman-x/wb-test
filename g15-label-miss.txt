@@ -1,0 +1,3 @@
+# 登录 标签缺失对照
+
+G-15 label-miss PR: title contains 登录 but no bug label.
